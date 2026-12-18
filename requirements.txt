@@ -1,0 +1,6 @@
+requests
+pandas
+pyspark
+mysql-connector-python
+scipy
+matplotlib
